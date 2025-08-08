@@ -1,4 +1,4 @@
-# 📊 Data Visualization & Storytelling — Final Project
+# 📊 Fundamentals of Data Engineering— Final Project
 
 This repository contains my final project for **Data Visualization**, where I used Tableau to explore, analyze, and present insights through interactive dashboards. The project focuses on **[insert topic or dataset name]**, aiming to uncover meaningful patterns and trends using data storytelling techniques.
 
