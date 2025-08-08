@@ -1,0 +1,24 @@
+
+---
+
+## 🔍 Insights from the Dashboard
+1. **Trend Analysis:** Identify key changes over time.
+2. **Geospatial Insights:** Understand regional differences through maps.
+3. **Category Comparisons:** Highlight top/bottom performers.
+4. **KPIs:** Quick view of important metrics.
+
+---
+
+## 📸 Preview
+*(Insert screenshots from your dashboard here)*
+Example:
+
+![Dashboard Preview](screenshots/dashboard1.png)
+
+---
+
+## 🛠 How to Open
+1. Download and install **[Tableau Public](https://public.tableau.com/app/discover)** or **Tableau Desktop**.
+2. Clone this repository:
+   ```bash
+   git clone https://github.com/your-username/your-repo-name.git
